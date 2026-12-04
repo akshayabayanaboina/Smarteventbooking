@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1796366851042,
+      "tag": "0000_event_booking_core",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1796366869170,
+      "tag": "0001_event_images_policies",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1796373656149,
+      "tag": "0002_restrict_event_visibility",
+      "breakpoints": true
+    }
+  ]
+}
